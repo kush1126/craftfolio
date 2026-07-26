@@ -1,0 +1,36 @@
+﻿[Arrow]
+Path=Diamond Pickaxe (normal).cur
+
+[Hand]
+Path=Diamond Pickaxe (link).ani
+
+[AppStarting]
+Path=Diamond Pickaxe (loading).ani
+
+[SizeAll]
+Path=Diamond Pickaxe (move).ani
+
+[SizeNESW]
+Path=Diamond Pickaxe (resize 2).cur
+
+[SizeNWSE]
+Path=Diamond Pickaxe (resize 1).cur
+
+[SizeWE]
+Path=Diamond Pick (resize horizontal).cur
+
+[SizeNS]
+Path=Diamond Pick (resize vertical).cur
+
+[IBeam]
+Path=Diamond Pickaxe (text).cur
+
+[NWPen]
+Path=Diamond Pickaxe (handwrite).cur
+
+[No]
+Path=Diamond Pickaxe (unavailable).ani
+
+[Crosshair]
+Path=Diamond Pickaxe (precision select).cur
+
