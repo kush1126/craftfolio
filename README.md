@@ -1,36 +1,132 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ⛏️ Craftfolio 🪖
 
-## Getting Started
+Choose Your Reality: An interactive, multi-themed 3D developer portfolio that bridges gaming aesthetics with clean, modern web engineering. Explore the developer's journey through three distinct, immersive modes: **Minecraft**, **PUBG**, and **Human (Professional)**.
 
-First, run the development server:
+🔗 **Live Project Repository:** [https://github.com/kush1126/craftfolio](https://github.com/kush1126/craftfolio)
+
+---
+
+## 🌌 The Three Realities
+
+### 1. ⛏️ Minecraft Mode (Survival Mode)
+*“Craft through my journey.”*
+- **Voxel Aesthetic:** Immersive retro-voxel background colors and grids.
+- **Interactive 3D Steve:** A responsive, interactive 3D model of Steve.
+- **Block Mining:** Break blocks (Dirt, Diamond Ore, Gold Ore, Emerald Ore) with realistic sound effects, custom pickaxe cursors (Wood, Stone, Iron, Gold, Diamond, Netherite), and mining particle effects.
+- **Advancement Popups:** Custom Minecraft-styled achievements popping up in the corner (e.g., *“The End is Near”*, *“Enchanter”*).
+- **Day/Night Cycle:** Dynamic theme changes simulating a survival environment.
+
+### 2. 🪖 PUBG Mode (Battle Royale)
+*“Drop into my career.”*
+- **Military Desert Theme:** Built with gold, dark sand, and military accents.
+- **Interactive 3D Pharaoh:** Features a fully interactive, animated 3D model of the PUBG Pharaoh X-Suit.
+- **Supply Crates:** Interactive crates that users can loot to find skills, projects, and career highlights.
+- **Kill Feed:** A retro PUBG-style kill feed in the corner showing accomplishments as player notifications (e.g., *“kush1126 knocked out Bug with React”*).
+- **Crosshair Cursor:** Custom crosshair and tactical pan cursors.
+
+### 3. 👤 Human Mode (Professional)
+*“Just show me the portfolio.”*
+- **Sleek Apple & Linear Design:** Standard minimalist, ultra-premium dark mode layout with fine typography and glassmorphic panels.
+- **3D Animations:** Subtle, non-intrusive 3D models floating in space to elevate visual weight.
+- **Lenis Smooth Scroll:** Elegant, fluid scrolling animations.
+- **Modern Performance:** Optimized for recruitment, featuring a direct layout showcasing professional experience, production projects, and technical skills.
+
+---
+
+## 🛠️ Tech Stack & Libraries
+
+- **Framework:** [Next.js 16](https://nextjs.org/) (App Router)
+- **Runtime:** [React 19](https://react.dev/) & [TypeScript](https://www.typescriptlang.org/)
+- **3D Graphics:** [Three.js](https://threejs.org/) via [@react-three/fiber](https://r3f.docs.pmnd.rs/) and [@react-three/drei](https://github.com/pmndrs/drei)
+- **Animations:** [GSAP (GreenSock)](https://greensock.com/gsap/) with `@gsap/react` for complex visual timelines & [Framer Motion](https://www.framer.com/motion/) for fluid page transitions
+- **State Management:** [Zustand](https://github.com/pmndrs/zustand) for shared global configurations (like universe state, sound settings, and theme memory)
+- **Styling:** [Tailwind CSS v4](https://tailwindcss.com/) for lightning-fast modern styles
+- **Smooth Scroll:** [Lenis](https://lenis.darkroom.engineering/) for natural feeling scroll experiences
+
+---
+
+## 📂 Project Structure
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+craftfolio/
+├── public/                 # Static Assets
+│   ├── audio/              # Sound effects (mining, clicks, breaking)
+│   ├── cursors/            # Custom cursors (picks, crosshairs)
+│   ├── steve_3d/           # Voxel Steve 3D GLTF models
+│   ├── pharaoh_3d/         # Pharaoh X-Suit 3D GLTF models
+│   ├── nether_portal_3d/   # Nether Portal 3D GLTF models
+│   └── ghast_3d/           # Ghast 3D GLTF models
+├── src/
+│   ├── app/                # Next.js App Router Page Entrypoints
+│   │   ├── choose/         # Landing Page: Mode Selector
+│   │   ├── minecraft/      # Minecraft reality UI
+│   │   ├── pubg/           # PUBG reality UI
+│   │   ├── human/          # Clean, professional profile
+│   │   └── layout.tsx      # Core root layout (fonts, providers)
+│   ├── components/         # Reusable Component Layer
+│   │   ├── minecraft/      # Steve3D, BreakableBlock, Advancements
+│   │   ├── pubg/           # Pharaoh3D, CrateLoot, KillFeed
+│   │   └── human/          # High-fidelity cards and listings
+│   ├── data/               # Static developer profile information
+│   │   ├── achievements.ts # Gaming-integrated accomplishments
+│   │   ├── experience.ts   # Work and hackathon history
+│   │   ├── projects.ts     # Shipped projects
+│   │   └── skills.ts       # Categorized developer competencies
+│   ├── store/              # Zustand global states (theme & universe)
+│   └── utils/              # Sound controller & helper scripts
+├── download_assets.py      # Script to automate downloading external assets
+└── next.config.ts          # Project compiler and NextJS configurations
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🚀 Getting Started
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 📋 Prerequisites
+- **Node.js** (v18.x or higher recommended)
+- **npm** or **yarn** / **pnpm**
+- **Python** (for running the asset downloader script)
 
-## Learn More
+### 📥 Installation Steps
 
-To learn more about Next.js, take a look at the following resources:
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/kush1126/craftfolio.git
+   cd craftfolio
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+3. **Download assets:**
+   The project depends on standard Minecraft block textures. Run the Python utility to download them directly from the open-source assets repository:
+   ```bash
+   python download_assets.py
+   ```
 
-## Deploy on Vercel
+4. **Run the development server:**
+   ```bash
+   npm run dev
+   ```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+5. **Open in browser:**
+   Open [http://localhost:3000](http://localhost:3000) to choose your reality.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 📦 Building for Production
+
+To create an optimized production build of the website:
+
+```bash
+npm run build
+npm run start
+```
+
+---
+
+## 🛡️ License
+
+This project is open-source and available under the MIT License. Feel free to use and adapt sections for your own gaming-themed portfolios!
