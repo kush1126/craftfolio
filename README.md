@@ -127,6 +127,24 @@ npm run start
 
 ---
 
+## 🖱️ Custom Cursor Assets
+
+This repository includes custom cursor sets used in the interactive realities of the portfolio:
+
+### 🎮 Sweezy Cursors Packs
+* **Minecraft Enchanted Golden Pickaxe (Animated)** — Located in [Minecraft Enchanted Golden Pickaxe Animated](file:///c:/Users/Kush%20Maurya/OneDrive/Desktop/craftfolio/Minecraft%20Enchanted%20Golden%20Pickaxe%20Animated)
+* **Minecraft Enchanted Netherite Pickaxe (Animated)** — Located in [Minecraft Enchanted Netherite Pickaxe Animated](file:///c:/Users/Kush%20Maurya/OneDrive/Desktop/craftfolio/Minecraft%20Enchanted%20Netherite%20Pickaxe%20Animated)
+* **PUBG Target Practice Pan & Surrender Mask** — Located in [pubg_assets](file:///c:/Users/Kush%20Maurya/OneDrive/Desktop/craftfolio/pubg_assets)
+* **Credits & Support:** Sourced from [Sweezy Cursors](https://sweezy-cursors.com/). Support the creators via [Buy Me A Coffee](https://buymeacoffee.com/sweezysquad).
+* **License:** Permitted for personal, non-commercial use only.
+
+### ⛏️ Diamond Pickaxe Cursor Set
+* **Minecraft Diamond Pickaxe Set** — Located in [diamond-pickaxe](file:///c:/Users/Kush%20Maurya/OneDrive/Desktop/craftfolio/diamond-pickaxe)
+* **Credits & Support:** Created by [Echo710](http://www.rw-designer.com/user/65106), downloaded from [RealWorld Graphics](http://www.rw-designer.com/cursor-set/diamond-pickaxe).
+* **License:** Free for personal, non-commercial use.
+
+---
+
 ## 🛡️ License
 
 This project is open-source and available under the MIT License. Feel free to use and adapt sections for your own gaming-themed portfolios!
